@@ -1,0 +1,15 @@
+2025-09-17 11:19:24,103 - INFO - Started ingesting file: begin_inventory.csv | Shape: (206529, 9)
+2025-09-17 11:19:30,517 - INFO - Data ingested into table: begin_inventory
+2025-09-17 11:19:31,463 - INFO - Started ingesting file: end_inventory.csv | Shape: (224489, 9)
+2025-09-17 11:19:38,327 - INFO - Data ingested into table: end_inventory
+2025-09-17 11:19:49,856 - INFO - Started ingesting file: purchases.csv | Shape: (2372474, 16)
+2025-09-17 11:21:54,378 - INFO - Data ingested into table: purchases
+2025-09-17 11:21:56,173 - INFO - Started ingesting file: purchase_prices.csv | Shape: (12261, 9)
+2025-09-17 11:21:56,921 - INFO - Data ingested into table: purchase_prices
+2025-09-17 11:22:49,000 - INFO - Started ingesting file: sales.csv | Shape: (12825363, 14)
+2025-09-17 15:08:08,243 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 15:08:08,320 - WARNING - No such comm: b8d73219-a16c-4192-a771-f7fd50c6104a
+2025-09-17 15:08:08,322 - DEBUG - Current comms: []
+2025-09-17 15:08:08,333 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 15:08:08,354 - WARNING - No such comm: c9edf03c-69af-4094-9174-3769adb8c570
+2025-09-17 15:08:08,355 - DEBUG - Current comms: []
